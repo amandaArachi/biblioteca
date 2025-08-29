@@ -1,0 +1,13 @@
+hr {
+    margin: 0;
+}
+
+.rodape {
+    background-color: var(--cor-fundo-footer);
+}
+
+.rodape__titulo {
+    color: var(--cor-texto-footer);
+    padding: 1em 0;
+    margin: 0 1.5em;
+}

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alurabooks</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="cabecalho">
+        <div class="container">
+            <input type="checkbox" id="menu" class="container__botao">
+            <label for="menu">
+                <span class="cabecalho__menu container__img"></span>
+            </label>
+            <ul class="lista-menu">
+                <li class="lista-menu__titulo">Categorias</li>
+                <li class="lista-menu__item"><a href="#" class="lista-menu__link">Programação</a>
+                </li>
+                <li class="lista-menu__item"><a href="#" class="lista-menu__link">Front-end</a>
+                </li>
+                <li class="lista-menu__item"><a href="#" class="lista-menu__link">Infraestrutura</a>
+                </li>
+                <li class="lista-menu__item"><a href="#" class="lista-menu__link">Business</a>
+                </li>
+                <li class="lista-menu__item"><a href="#" class="lista-menu__link">Design & Ux</a>
+                </li>
+            </ul>
+            <img src="img/Logo.svg" alt="logo alurabooks">
+        </div>
+        <div class="container">
+            <a href="#"><img src="img/Favoritos.svg" class="container__img"></a>
+            <a href="#"><img src="img/Compras.svg" class="container__img"></a>
+            <a href="#"><img src="img/Usuario.svg" class="container__img"></a>
+        </div>
+    </header>
+    <section class="banner">
+        <h2 class="banner__titulo">Já sabe por onde começar?</h2>
+        <p class="banner__paragrafo">Encontre em nossa estante o que precisa para seu desenvolvimento!</p>
+        <input type="search" class="banner__pesquisa" placeholder="Qual será sua próxima leitura?">
+    </section>
+    <section class="carrossel">
+        <h2 class="carrossel__titulo">Últimos lançamentos</h2>
+        <!-- Slider main container -->
+        <div class="swiper">
+            <!-- If we need pagination -->
+            <div class="swiper-pagination"></div>
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+                <!-- Slides -->
+                <div class="swiper-slide"><img src="./img/ApacheKafka.svg" alt="Apache kafka"></div>
+                <div class="swiper-slide"><img src="./img/Liderança.svg" alt="Liderança em design"></div>
+                <div class="swiper-slide"><img src="./img/Javascript.svg" alt="Javascript assertivo"></div>
+                <div class="swiper-slide"><img src="./img/Arquitetura.svg" alt="Arquitetura de software"></div>
+                <div class="swiper-slide"><img src="./img/Gestão2.svg" alt="Gestão de produtos"></div>
+                ...
+            </div>
+            <!-- If we need navigation buttons -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+
+            <!-- If we need scrollbar -->
+            <div class="swiper-scrollbar"></div>
+        </div>
+
+        <div class="card">
+            <!--primeira linha-->
+            <div class="card__descricao">
+                <!--primeira coluna-->
+                <div class="descricao">
+                    <h3 class="descricao__subtitulo">Talvez você também se interesse por...</h3>
+                    <h2 class="descricao__titulo">Angular 11 e Firebase</h2>
+                    <p class="descricao__paragrafo">Construindo uma aplicação integrada com a plataforma do Google.</p>
+                </div>
+                <!--segunda coluna-->
+                <img src="img/Angular.svg" alt="angular">
+            </div>
+            <!--segunda linha-->
+            <div class="card__botao">
+                <!--primeira coluna-->
+                <ul class="botao">
+                    <li class="botao__item"><a href="#"><img src="img/Favoritos.svg" alt="favoritar livro"></a></li>
+                    <li class="botao__item"><a href="#"><img src="img/Compras.svg" alt="adicionar ao carrinho"></a></li>
+                </ul>
+                <!--segunda coluna-->
+                <a href="#" class="botao__link">Saiba mais</a>
+            </div>
+        </div>
+    </section>
+    <section class="carrossel">
+        <h2 class="carrossel__titulo">Mais vendidos</h2>
+        <!-- Slider main container -->
+        <div class="swiper">
+            <!-- If we need pagination -->
+            <div class="swiper-pagination"></div>
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+                <!-- Slides -->
+                <div class="swiper-slide"><img src="./img/Arquitetura.svg"></div>
+                <div class="swiper-slide"><img src="./img/Guia Front-end.svg"></div>
+                <div class="swiper-slide"><img src="./img/Liderança.svg"></div>
+                <div class="swiper-slide"><img src="./img/Tuning.svg"></div>
+                <div class="swiper-slide"><img src="./img/ReactNative.svg"></div>
+                ...
+            </div>
+            <!-- If we need navigation buttons -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+
+            <!-- If we need scrollbar -->
+            <div class="swiper-scrollbar"></div>
+        </div>
+        <div class="card">
+            <div class="card__descricao">
+                <div class="descricao">
+                    <img src="./img/Estrelinhas.svg" alt="5 estrelas">
+                    <h3 class="descricao__subtitulo">Autora do mês</h3>
+                    <h2 class="descricao__titulo">Juliana Agarikov</h2>
+                    <p class="descricao__paragrafo">Analista de sistemas e escritora, Juliana é especialista em Front-End. </p>
+                </div>
+                <img src="./img/Perfil-escritora 1.svg" alt="fotografia autora" class="descricao__img-estrelinha">
+            </div>
+            <div class="card__botao">
+                <ul class="botao">
+                    <li class="botao__item"><a href="#"><img src="./img/Favoritos.svg" alt="favoritar"></a></li>
+                    <li class="botao__item"><a href="#"><img src="./img/Compras.svg" alt="adicionar ao carrinho"></a></li>
+                </ul>
+                <a href="#" class="botao__link">Saiba mais</a>
+            </div>
+        </div>
+    </section>
+    <section class="topicos">
+        <h2 class="topicos__titulo">Tópicos visitados recetemente</h2>
+        <ul class="topicos__lista">
+            <li class="lista__item"><a href="#" class="lista__link">Android</a></li>
+            <li class="lista__item"><a href="#" class="lista__link">Marketing digital</a></li>
+            <li class="lista__item"><a href="#" class="lista__link">Agile</a></li>
+            <li class="lista__item"><a href="#" class="lista__link">Startups</a></li>
+            <li class="lista__item"><a href="#" class="lista__link">Html & css</a></li>
+            <li class="lista__item"><a href="#" class="lista__link">Python</a></li>
+            <li class="lista__item"><a href="#" class="lista__link">OO</a></li>
+            <li class="lista__item"><a href="#" class="lista__link">Java</a></li>
+        </ul>
+    </section>
+    <section class="contato">
+        <h2 class="contato__titulo">Fique por dentro das novidades!</h2>
+        <p class="contato__paragrafo">Atualizações de e-books, novos livros, promoções e outros.</p>
+        <input type="email" placeholder="Cadastre seu e-mail" class="contato__email">
+    </section>
+    <hr/>
+    <footer class="rodape">
+        <p class="rodape__titulo">Grupo Alura</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        const swiper = new Swiper('.swiper', {
+            spaceBetween: 10,
+            slidesPerView: 3,
+            pagination: {
+                el: '.swiper-pagination',
+                type: 'bullets',
+            }
+        });
+    </script>
+</body>
+
+</html>

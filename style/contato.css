@@ -1,0 +1,38 @@
+.contato {
+    background-color: var(--cor-primario);
+    padding: 1em;
+}
+
+.contato__titulo {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0 0.5em;
+}
+
+.contato__paragrafo {
+    margin: 0.5em 0 1em 0.5em;
+    font-weight: 300;
+}
+
+.contato__email {
+    border: 1px solid var(--cor-paleta-secundaria);
+    border-radius: 24px;
+    width: 88%;
+    padding: 1em;
+    margin: 0 0.5em;
+
+}
+
+.contato__email::placeholder {
+    font-family: var(--fonte-principal);
+    background: url(../img/envelope.svg) no-repeat;
+    background-position: 0.5em;
+    padding-left: 3em;
+}
+
+.contato__titulo, .contato__paragrafo, .contato__email {
+    background: var(--cor-secundario);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}

@@ -1,0 +1,31 @@
+.topicos {
+    background: var(--cor-secundario);
+    text-align: center;
+    padding: 1em 0;
+}
+
+.topicos__titulo {
+    color: var(--cor-primario);
+    font-weight: 300;
+    text-transform: uppercase;
+    margin: 1em 0;
+}
+
+.topicos__lista {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.lista__item {
+    margin: 1.5em 0.5em;
+}
+
+.lista__link {
+    color: var(--cor-primario);
+    font-size: 14px;
+    font-weight: 700;
+    background-color: var(--cor-terciario);
+    padding: 1em;
+    text-decoration: none;
+}
