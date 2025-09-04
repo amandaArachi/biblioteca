@@ -3,11 +3,54 @@ hr {
 }
 
 .rodape {
-    background-color: var(--cor-fundo-footer);
+    background-color: var(--cor-primario);
 }
 
 .rodape__titulo {
-    color: var(--cor-texto-footer);
+    color: var(--cor-neutra);
     padding: 1em 0;
     margin: 0 1.5em;
+}
+
+.rodape-lista {
+    display: none;
+}
+
+@media screen and (min-width: 1024px) {
+    .rodape {
+        display: flex;
+        justify-content: space-around;
+        padding: 3em 0;
+    }
+
+    .rodape-lista {
+        display: block;
+    }
+
+    .rodape-lista__titulo {
+        font-size: 14px;
+        font-weight: 400;
+        color: #858585;
+        margin: 1.5em 0;
+    }
+
+    .rodape-lista__item {
+        display: flex;
+        align-items: center;
+        gap: 0.5em;
+        margin: 0.5em 0;
+    }
+
+    .rodape__titulo {
+        font-size: 24px;
+        margin: 0;
+    }
+    
+    .rodape-lista__link {
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 400;
+        color: #474646;
+    }
+
 }

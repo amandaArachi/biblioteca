@@ -12,7 +12,8 @@
     width: 100%;
 }
 
-.swiper-button-prev, .swiper-button-next {
+.swiper-button-prev,
+.swiper-button-next {
     display: none;
 }
 
@@ -75,4 +76,36 @@
     background-color: var(--cor-terciario);
 }
 
+@media screen and (min-width: 1024px) {
+    .carrossel__titulo {
+        font-size: 26px;
+        padding: 2em 0 1em 0
+    }
 
+    .swiper-button-prev,
+    .swiper-button-next {
+        display: block;
+        top: 60%;
+        background: var(--cor-secundario);
+        border-radius: 50%;
+        padding: 1.3em 1.7em;
+        --swiper-navigation-size: 20px;
+        --swiper-navigation-sides-offset: 0;
+        --swiper-navigation-color: #fff;
+        
+    }
+
+    .swiper-pagination {
+        margin: 2em 0 3em 0;
+    }
+
+    .swiper {
+        width: 70%;
+    }
+
+    .card {
+        width: 55%;
+        margin: 2.5em auto;
+    }
+
+}

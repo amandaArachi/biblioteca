@@ -29,3 +29,22 @@
     padding: 1em;
     text-decoration: none;
 }
+
+@media screen and (min-width: 1024px) {
+    .topicos__titulo {
+        font-size: 24px;
+    }
+
+    .lista__link {
+        font-size: 24px;
+    }
+
+    .topicos__lista {
+        margin: 0 5em;
+    }
+
+    .lista__item {
+        margin: 2.3em 0.6em;
+    }
+
+}

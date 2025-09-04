@@ -6,7 +6,7 @@
 .contato__titulo {
     font-size: 18px;
     font-weight: 500;
-    margin: 0 0.5em;
+    margin-left: 0.5em;
 }
 
 .contato__paragrafo {
@@ -35,4 +35,31 @@
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
+}
+
+@media screen and (min-width: 1024px) {
+    .contato {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .contato__descricao {
+        margin-right: 5em;
+        width: 30%;
+    }
+
+    .contato__titulo {
+        font-size: 24px;
+        margin: 1em 0;
+    }
+
+    .contato__paragrafo {
+        margin-left: 0;
+    }
+
+    .contato__email {
+        width: 30%;
+    }
+
 }

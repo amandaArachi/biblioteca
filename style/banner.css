@@ -33,3 +33,22 @@
     background: url(../img/Pesquisa.svg) no-repeat;
     background-position: 1em 0;
     }
+
+    @media screen and (min-width: 1024px) {
+        .banner {
+            padding: 6em 2em;
+        }
+
+        .banner__titulo {
+            font-size: 36px;
+        }
+
+        .banner__paragrafo {
+            margin: 1.5em;
+        }
+
+        .banner__pesquisa {
+            padding: 1.5em;
+            width: 50%;
+        }
+    }
