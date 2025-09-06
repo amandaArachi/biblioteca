@@ -30,7 +30,7 @@ hr {
     .rodape-lista__titulo {
         font-size: 14px;
         font-weight: 400;
-        color: #858585;
+        color: var(--cor-contato);
         margin: 1.5em 0;
     }
 
@@ -50,7 +50,18 @@ hr {
         text-decoration: none;
         font-size: 14px;
         font-weight: 400;
-        color: #474646;
+        color: var(--cor-contato-escuro);
     }
 
+    .rodape-lista__link:hover {
+        color: var(--cor-terciario);
+    }
+
+}
+
+@media screen and (min-width: 1728px) {
+    .rodape-lista {
+        border-left: 1px solid var(--cor-contato);
+        padding-left: 1em;
+    }
 }

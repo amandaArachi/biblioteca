@@ -30,6 +30,10 @@
     padding: 1em;
 }
 
+.descricao__icone-estrelinha {
+    margin-bottom: 0.5em;
+}
+
 .card__descricao {
     display: flex;
     justify-content: space-between;
@@ -39,7 +43,6 @@
 .descricao__subtitulo {
     color: var(--cor-terciario);
     font-weight: 700;
-    margin-top: 0.5em;
 }
 
 .descricao__titulo {
@@ -51,6 +54,10 @@
 
 .descricao__paragrafo {
     font-size: 14px;
+}
+
+.descricao__img {
+    margin-left: 1em;
 }
 
 .card__botao {
@@ -76,6 +83,11 @@
     background-color: var(--cor-terciario);
 }
 
+
+.swiper-pagination-bullet-active {
+        background: var(--cor-secundario);
+}
+
 @media screen and (min-width: 1024px) {
     .carrossel__titulo {
         font-size: 26px;
@@ -88,11 +100,10 @@
         top: 60%;
         background: var(--cor-secundario);
         border-radius: 50%;
-        padding: 1.3em 1.7em;
+        padding: 1.4em 1.7em;
         --swiper-navigation-size: 20px;
         --swiper-navigation-sides-offset: 0;
         --swiper-navigation-color: #fff;
-        
     }
 
     .swiper-pagination {
@@ -106,6 +117,67 @@
     .card {
         width: 55%;
         margin: 2.5em auto;
+    }
+
+    .swiper-pagination-bullet {
+        width: 12px;
+        height: 12px;
+    }
+
+    .botao__link:hover {
+        color: var(--cor-paleta-secundaria);
+    }
+
+}
+
+@media screen and (min-width: 1728px) {
+    .carrossel__titulo {
+        font-size: 32px;
+    }
+
+    .swiper-pagination {
+        margin: 4em 0 2em 0;
+    }
+
+    .carrossel-div {
+        display: flex;
+        padding-bottom: 6em;
+        align-items: center;
+        margin: 0 10vw;
+    }
+
+    .swiper {
+        width: 50%;
+    }
+
+    .card {
+        width: 40%;
+        margin-top: 10%;
+    }
+
+    .descricao__subtitulo {
+        font-size: 32px;
+    }
+
+    .descricao__paragrafo {
+        font-size: 16px;
+    }
+
+    .swiper-button-prev,
+    .swiper-button-next {
+        display: block;
+        top: 60%;
+        background: var(--cor-secundario);
+        border-radius: 50%;
+        padding: 1em 1.3em;
+        --swiper-navigation-size: 15px;
+        --swiper-navigation-sides-offset: 0;
+        --swiper-navigation-color: #fff;
+    }
+
+    .swiper-pagination-bullet {
+        width: 14px;
+        height: 14px;
     }
 
 }
